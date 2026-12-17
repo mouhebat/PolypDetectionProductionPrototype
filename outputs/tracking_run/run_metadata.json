@@ -1,0 +1,23 @@
+{
+    "project": "Polyp Detection and Tracking Prototype",
+    "model": "/content/drive/MyDrive/dataset/diagnosis/runs/yolo26n_training_class_params_v1/weights/best.pt",
+    "video": "/content/drive/MyDrive/dataset/diagnosis/test/VIM_polyp_sample/patient108_polyp_sample.avi",
+    "model_name": "YOLO26n",
+    "tracker": "botsort.yaml",
+    "track_conf": 0.1,
+    "capture_conf": 0.65,
+    "iou_threshold": 0.7,
+    "min_track_observations": 5,
+    "min_capture_gap_sec": 1.0,
+    "max_captures_per_track": 3,
+    "video_fps": 25.96795554286011,
+    "video_width": 720,
+    "video_height": 576,
+    "video_total_frames": 952,
+    "processed_frames": 949,
+    "processing_time_sec": 29.700815677642822,
+    "execution_time_utc": "2026-11-29T17:54:17.655304+00:00",
+    "device": "Tesla T4",
+    "purpose": "Research and portfolio prototype",
+    "clinical_validation": false
+}
